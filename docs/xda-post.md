@@ -1,6 +1,6 @@
 [MODULE][madrid] Fix under-display fingerprint — CN Xiaomi 18 Pro Max on Global ROM
 
-Download: https://github.com/babs90000/cnfphal-madrid/releases/latest
+Download: https://github.com/Babs90000/cnfphal-madrid/releases/latest
 Install: Magisk → Modules → Install from storage → reboot → enroll a fingerprint.
 Requirements: madrid CN (Goodix guw5228f), Global ROM OS4.0.5.0.XEOMIXM, unlocked bootloader, Magisk.
 
