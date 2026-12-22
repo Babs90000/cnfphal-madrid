@@ -1,0 +1,1 @@
+This module bundles two proprietary libraries (`libgf_hal.so`, `fingerprint.goodix_us2.so`) extracted from the official Xiaomi CN firmware (OS4.0.9.0.XEOCNXM). They remain the property of Xiaomi/Goodix and are included solely to restore fingerprint functionality on the same hardware. The scripts in this repository are provided as-is for personal use.
